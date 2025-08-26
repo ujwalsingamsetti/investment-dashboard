@@ -92,7 +92,7 @@ A full-stack investment dashboard application built with React.js and Node.js, f
    ```
 
    This will start:
-   - Backend server on http://localhost:5000
+   - Backend server on http://localhost:5001
    - Frontend development server on http://localhost:3000
 
 ## 🏗️ Project Structure
